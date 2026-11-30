@@ -49,14 +49,19 @@ The resource categories and workflow below describe the planned organization. Th
 |---|---|---|
 | Find D2 training code | [Kinatric/d2_rl_lab](https://github.com/Kinatric/d2_rl_lab) | Training repository |
 | Find D2 deployment code | [Kinatric/rl_sim2real](https://github.com/Kinatric/rl_sim2real) | Deployment repository |
-| Find SDK code | [Kinatric/sdk](https://github.com/Kinatric/sdk) | SDK repository |
+| Find DDS SDK code | [Kinatric/dds-sdk](https://github.com/Kinatric/dds-sdk) | DDS SDK repository |
+| Find RESTful API code | [Kinatric/restful-api](https://github.com/Kinatric/restful-api) | RESTful API repository |
 | Find Android code | [Kinatric/android](https://github.com/Kinatric/android) | Android repository |
 | Find iOS code | [Kinatric/ios](https://github.com/Kinatric/ios) | iOS repository |
 | Report an issue or contribute | [Contributing](#contributing) | Contributions welcome |
 
-### SDK Code
+### DDS SDK Code
 
-SDK code is maintained in [Kinatric/sdk](https://github.com/Kinatric/sdk). See that repository's README for SDK documentation, setup, and usage instructions.
+DDS SDK code is maintained in [Kinatric/dds-sdk](https://github.com/Kinatric/dds-sdk). See that repository's README for SDK documentation, setup, and usage instructions.
+
+### RESTful API Code
+
+RESTful API code is maintained in [Kinatric/restful-api](https://github.com/Kinatric/restful-api). See that repository's README for deployment requirements, configuration, and usage instructions.
 
 ### Android Code
 
