@@ -8,7 +8,7 @@ The full, unmodified texts are in [LICENSES/GPL-3.0-or-later.txt](LICENSES/GPL-3
 
 | Material | Applicable terms |
 | --- | --- |
-| `cad/`, `bom/`, hardware manufacturing/assembly documentation | CERN-OHL-W-2.0 for Kinatric-owned designs and related documentation. |
+| `cad/`, `3dprint/`, `bom/`, hardware manufacturing/assembly documentation | CERN-OHL-W-2.0 for Kinatric-owned designs and related documentation. |
 | Kinatric-owned software, firmware source and software documentation, when added | GPL-3.0-or-later; include file or directory notices when adding them. |
 | `tools/` | Links to vendor-hosted downloads; vendor software retains its own terms and is not covered by the Kinatric grants. |
 | `assets/` | Existing image/brand rights remain unchanged; no new license or trademark grant is made by this transition. |
