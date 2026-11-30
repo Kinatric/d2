@@ -10,6 +10,12 @@ This is the main repository for the D2 open-source robotics project. It serves a
 
 This repository connects D2 hardware design, motion data, policy training, simulation validation, and deployment resources. Hardware specifications, software dependencies, and compatibility will be documented with the corresponding releases.
 
+## Control and Development Architecture
+
+![Kinatric D2 control and development architecture](assets/architecture/d2-architecture.png)
+
+Mobile and third-party applications can choose either the RESTful API over HTTP/HTTPS or the DDS SDK. The HTTP server communicates directly with the DDS gateway.
+
 ## Meet Kinatric at CES 2027
 
 Kinatric will be exhibiting at **CES 2027, January 6-9, 2027**, in Las Vegas, Nevada. Visit our team to learn more about D2 and our robotics platform.
