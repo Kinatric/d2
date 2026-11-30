@@ -49,14 +49,14 @@ The resource categories and workflow below describe the planned organization. Th
 |---|---|---|
 | Find D2 training code | [Kinatric/d2_rl_lab](https://github.com/Kinatric/d2_rl_lab) | Training repository |
 | Find D2 deployment code | [Kinatric/rl_sim2real](https://github.com/Kinatric/rl_sim2real) | Deployment repository |
-| Find API code | [Kinatric/api](https://github.com/Kinatric/api) | API repository |
+| Find SDK code | [Kinatric/sdk](https://github.com/Kinatric/sdk) | SDK repository |
 | Find Android code | [Kinatric/android](https://github.com/Kinatric/android) | Android repository |
 | Find iOS code | [Kinatric/ios](https://github.com/Kinatric/ios) | iOS repository |
 | Report an issue or contribute | [Contributing](#contributing) | Contributions welcome |
 
-### API Code
+### SDK Code
 
-API code is maintained in [Kinatric/api](https://github.com/Kinatric/api). See that repository's README for API documentation, setup, and usage instructions.
+SDK code is maintained in [Kinatric/sdk](https://github.com/Kinatric/sdk). See that repository's README for SDK documentation, setup, and usage instructions.
 
 ### Android Code
 
